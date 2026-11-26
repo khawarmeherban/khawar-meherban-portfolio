@@ -22,9 +22,12 @@ Edit `js/data.js` for:
 - skills
 - projects
 - education
+- certificates and learning links
 - community content
 - current interests
 - Formspree endpoint
+
+Certificate cards and their verification/course links are configured in `js/data.js`. Files linked from the portfolio are stored in `assets/certificates/`. One supplied scan is deliberately not copied because it contains a government ID number.
 
 Replace `assets/cv/Khawar-Meherban-CV.txt` with a PDF or another CV format and update the download link in `index.html`.
 

@@ -7,6 +7,7 @@
   .skill-card,.skill-card:nth-child(4),.skill-card:nth-child(5) { grid-column:span 1; }
   .community-grid { grid-template-columns:repeat(2,1fr); }
   .interest-orbit { grid-template-columns:repeat(2,1fr); }
+  .credentials-grid { grid-template-columns:repeat(2,1fr); }
 }
 
 @media (max-width: 768px) {
@@ -50,6 +51,9 @@
   .education-layout { grid-template-columns:1fr; }
   .degree-card,.learning-card { min-height:330px;padding:24px; }
   .degree-card h3 { margin-top:50px;font-size:42px; }
+  .credentials-header { display:block;margin-top:54px; }
+  .credentials-header > p { margin-top:16px; }
+  .credentials-grid { grid-template-columns:1fr; }
   .community-grid { grid-template-columns:1fr; }
   .interest-orbit { grid-template-columns:1fr 1fr; }
   .interest-item { min-height:110px; }

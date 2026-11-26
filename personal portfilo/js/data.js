@@ -107,12 +107,12 @@ export const projects = [
   {
     title: "Dar-ul-Ilm Institute",
     category: "Web",
-    description: "An educational institute web project built with a modern TypeScript and Next.js stack.",
-    longDescription: "A modern web presence for an educational institute. Final production details and verified repository links should be inserted before publishing.",
+    description: "A knowledge and learning publication covering research, technology, philosophy, and history.",
+    longDescription: "The official Dar-ul-Ilm Institute website, with articles and learning resources across knowledge, spirituality, technology, philosophy, and history.",
     stack: ["Next.js", "TypeScript", "Web Development"],
     status: "Verified stack",
     github: null,
-    live: null,
+    live: "https://www.darulilmofficial.com/",
     featured: true,
     accent: "cyan"
   },
@@ -131,12 +131,12 @@ export const projects = [
   {
     title: "AlphaHand",
     category: "Computer Vision",
-    description: "A sign-language recognition experiment combining vision, landmarks, and generative AI.",
-    longDescription: "A computer vision project for sign-language recognition. Replace this description with verified implementation details and demos when available.",
+    description: "A live ASL alphabet detection and communication system with real-time hand gesture recognition.",
+    longDescription: "A browser-based American Sign Language communication system for real-time hand gesture recognition and bidirectional communication. The live site identifies MediaPipe and machine learning among its technologies.",
     stack: ["Python", "OpenCV", "MediaPipe", "Flask", "Gemini API"],
-    status: "Verified project idea",
+    status: "Live demo",
     github: null,
-    live: null,
+    live: "https://alphahand.netlify.app/",
     featured: true,
     accent: "cyan"
   },
@@ -176,6 +176,123 @@ export const education = {
     ["Other courses", "Add verified certificates"]
   ]
 };
+
+export const credentials = [
+  {
+    title: "Start Writing Prompts like a Pro",
+    issuer: "Google · Coursera",
+    date: "November 2026",
+    kind: "Verified certificate",
+    href: "https://www.coursera.org/account/accomplishments/verify/ZO8DCVDBAW24"
+  },
+  {
+    title: "Crash Course on Python",
+    issuer: "Google · Coursera",
+    date: "October 2026",
+    kind: "Verified certificate",
+    href: "https://www.coursera.org/account/accomplishments/verify/BCID3R4UQI63"
+  },
+  {
+    title: "Programming for Everybody (Getting Started with Python)",
+    issuer: "University of Michigan · Coursera",
+    date: "August 2023",
+    kind: "Verified certificate",
+    href: "https://www.coursera.org/account/accomplishments/verify/BH7PL68VFG4C"
+  },
+  {
+    title: "Introduction to Data Science",
+    issuer: "Cisco Networking Academy",
+    date: "February 2025",
+    kind: "Certificate",
+    href: "assets/certificates/cisco-introduction-to-data-science.pdf"
+  },
+  {
+    title: "Python Essentials 2",
+    issuer: "Cisco Networking Academy · OpenEDG Python Institute",
+    date: "February 2025",
+    kind: "Certificate",
+    href: "assets/certificates/python-essentials-2.pdf"
+  },
+  {
+    title: "International Association of Engineers Membership",
+    issuer: "IAENG",
+    date: "January 2025",
+    kind: "Membership",
+    href: "assets/certificates/iaeng-membership.pdf"
+  },
+  {
+    title: "AI Training — Artificial Intelligence, Machine Learning & Deep Learning",
+    issuer: "NAVTTC · Prime Minister's Youth Skills Development Program",
+    date: "2025",
+    kind: "Certificate",
+    note: "Original scan withheld because it contains a government ID number."
+  },
+  {
+    title: "STEAM, Computer Science & Entrepreneurship Training",
+    issuer: "LearnOBots · Disruptive Education",
+    kind: "Participation certificate",
+    href: "assets/certificates/steam-computer-science-entrepreneurship-training.pdf"
+  },
+  {
+    title: "Freelancers Skills Workshop",
+    issuer: "Pakistan Software Export Board · Gilgit-Baltistan",
+    date: "2022",
+    kind: "Participation certificate",
+    href: "assets/certificates/freelancers-skills-workshop-2022.pdf"
+  },
+  {
+    title: "Microsoft Imagine Cup — Team KIU",
+    issuer: "Microsoft",
+    date: "2020",
+    kind: "Participation certificate",
+    href: "assets/certificates/microsoft-imagine-cup-2020.pdf"
+  },
+  {
+    title: "Quest Youth Camp",
+    issuer: "ITREB Gilgit",
+    date: "July 2019",
+    kind: "Participation certificate",
+    href: "assets/certificates/quest-youth-camp-2019.pdf"
+  },
+  {
+    title: "Youth Weekend Camp",
+    issuer: "Aga Khan Youth & Sports Board for Ishkoman Puniyal",
+    date: "2023",
+    kind: "Participation certificate",
+    href: "assets/certificates/akysb-youth-weekend-camp-2023.pdf"
+  },
+  {
+    title: "Certificate of Appreciation",
+    issuer: "Islamabad Model College for Girls, F-7/4",
+    date: "July 2025",
+    kind: "Certificate",
+    href: "assets/certificates/certificate-appreciation.pdf"
+  },
+  {
+    title: "Participation Certificate",
+    issuer: "Sila Imami Ismaili Clifton Scouts Group, Karachi",
+    kind: "Certificate",
+    href: "assets/certificates/ismaili-scouts-participation.pdf"
+  },
+  {
+    title: "Automating Real-World Tasks with Python",
+    issuer: "Google · Coursera",
+    kind: "Course page",
+    href: "https://coursera.org/share/a0cc222025d2593a3de528d06fa8676e"
+  },
+  {
+    title: "AI Fundamentals",
+    issuer: "Google · Coursera",
+    kind: "Course page",
+    href: "https://coursera.org/share/dae1e5e75daddf6fca27487e61e92a06"
+  },
+  {
+    title: "The Nuts and Bolts of Machine Learning",
+    issuer: "Google · Coursera",
+    kind: "Course page",
+    href: "https://coursera.org/share/e88cab969aa4438379c6d6caba47dda7"
+  }
+];
 
 export const community = [
   { title: "STEM Education", text: "Helping learners connect classroom concepts with practical technology projects.", mark: "01" },

@@ -1,4 +1,4 @@
-import { personal, about, experiences, skillGroups, projects, education, community, interests } from "./data.js";
+import { personal, about, experiences, skillGroups, projects, education, credentials, community, interests } from "./data.js";
 import { setupAnimations, setupRotatingRoles } from "./animations.js";
 import {
   setupNavigation,
@@ -120,6 +120,21 @@ document.getElementById("learningCard").innerHTML = `
     <div class="learning-item"><strong>${title}</strong><span>${detail}</span></div>
   `).join("")}</div>
 `;
+
+document.getElementById("credentialsGrid").innerHTML = credentials.map((credential) => {
+  const action = credential.href
+    ? `<a href="${credential.href}"${credential.href.startsWith("http") ? ' target="_blank" rel="noreferrer"' : ' target="_blank"'}>${credential.kind === "Course page" ? "Course page ↗" : credential.href.startsWith("http") ? "Verify certificate ↗" : "View certificate ↗"}</a>`
+    : `<span class="credential-note">${credential.note}</span>`;
+
+  return `
+    <article class="credential-card reveal">
+      <div class="credential-card-top"><span>${credential.kind}</span>${credential.date ? `<span>${credential.date}</span>` : ""}</div>
+      <h4>${credential.title}</h4>
+      <p>${credential.issuer}</p>
+      ${action}
+    </article>
+  `;
+}).join("");
 
 document.getElementById("communityGrid").innerHTML = community.map((item) => `
   <article class="community-card reveal">
