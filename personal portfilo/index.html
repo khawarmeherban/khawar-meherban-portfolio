@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07090F">
+  <title>Khawar Meherban | Software Engineer & AI Explorer</title>
+  <meta name="description" content="Portfolio of Khawar Meherban, a software engineering graduate building software, exploring AI, and teaching technology.">
+  <meta name="keywords" content="Khawar Meherban, Software Engineer, AI, Generative AI, STEM Educator, Pakistan">
+  <meta name="author" content="Khawar Meherban">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:title" content="Khawar Meherban — Digital Engineer">
+  <meta property="og:description" content="Software development, AI, education, and practical innovation.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/khawar-meherban.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <svg class="preloader-mark" viewBox="0 0 100 100">
+      <path d="M18 82V18L50 64L82 18V82M18 18L50 50L82 18" />
+    </svg>
+  </div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Khawar Meherban home">KM<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#journey">Journey</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+        <span class="theme-toggle-track"><span class="theme-toggle-thumb"></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" data-section="home">
+      <canvas id="circuitCanvas" class="circuit-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="status-dot"></span><span id="availabilityText">Available for opportunities</span></div>
+          <h1 class="hero-title" aria-label="Engineering Ideas Into Intelligent Experiences">
+            <span class="title-line">Engineering Ideas</span>
+            <span class="title-line"><em>Into</em> Intelligent</span>
+            <span class="title-line">Experiences<span class="cyan-dot">.</span></span>
+          </h1>
+          <div class="hero-name" aria-label="Khawar Meherban">
+            <span>KHAWAR</span><span>MEHERBAN.</span>
+          </div>
+          <p class="hero-intro">I'm a Software Engineering graduate exploring the intersection of software development, artificial intelligence, and intelligent automation. I enjoy building digital solutions, experimenting with emerging technologies, and turning ideas into practical applications.</p>
+          <div class="role-line"><span class="role-prefix">01 /</span><span id="roleText" aria-live="polite">Software Developer</span></div>
+          <div class="hero-actions">
+            <a class="button button-primary magnetic" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary magnetic" href="assets/cv/Khawar-Meherban-CV.txt" download>Download My CV <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials" id="heroSocials"></div>
+        </div>
+        <aside class="hero-visual" aria-label="Digital engineering profile">
+          <div class="portrait-frame">
+            <div class="frame-label frame-label-top">SYSTEM / 001</div>
+            <img src="assets/images/khawar-meherban.png" alt="Portrait of Khawar Meherban" width="800" height="1000">
+            <div class="portrait-code">INTELLIGENCE<br>MEETS ENGINEERING</div>
+            <div class="frame-corners" aria-hidden="true"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about section" id="about" data-section="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">02 / ABOUT</div>
+          <h2>Curiosity Builds.<br><span>Engineering Connects.</span></h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <img src="assets/images/khawar-meherban.png" alt="Khawar Meherban in professional attire" loading="lazy" width="800" height="1000">
+            <div class="image-caption">RAWALPINDI, PK / 33.6844° N</div>
+          </div>
+          <div class="about-copy reveal">
+            <p class="lead" id="aboutIntro"></p>
+            <p id="aboutDetail"></p>
+            <div class="info-grid" id="aboutInfo"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey section" id="journey" data-section="journey">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">03 / JOURNEY</div>
+          <h2>Experience,<br><span>mapped in motion.</span></h2>
+        </header>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills" data-section="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">04 / CAPABILITIES</div>
+          <h2>A connected<br><span>technical ecosystem.</span></h2>
+        </header>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" data-section="projects">
+      <div class="container">
+        <header class="section-header projects-header reveal">
+          <div>
+            <div class="section-index">05 / SELECTED WORK</div>
+            <h2>Built with purpose.<br><span>Designed for impact.</span></h2>
+          </div>
+          <div class="project-filters" id="projectFilters" aria-label="Filter projects"></div>
+        </header>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="education section" id="education" data-section="education">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">06 / EDUCATION</div>
+          <h2>Always learning.<br><span>Always iterating.</span></h2>
+        </header>
+        <div class="education-layout">
+          <article class="degree-card reveal" id="degreeCard"></article>
+          <div class="learning-card reveal" id="learningCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="community section" id="community">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">07 / COMMUNITY</div>
+          <h2>Knowledge becomes<br><span>stronger when shared.</span></h2>
+        </header>
+        <div class="community-grid" id="communityGrid"></div>
+      </div>
+    </section>
+
+    <section class="interests section" id="interests">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-index">08 / CURRENT CURIOSITIES</div>
+          <h2>Exploring what<br><span>comes next.</span></h2>
+        </header>
+        <div class="interest-orbit" id="interestOrbit"></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" data-section="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <div class="section-index">09 / CONTACT</div>
+            <h2>Have an Idea<br><span>Worth Building?</span></h2>
+            <p>I'm open to software development opportunities, AI collaborations, research conversations, and practical technology projects.</p>
+            <div class="contact-details" id="contactDetails"></div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-row">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" required>
+              <span class="field-error" id="subjectError"></span>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button class="button button-primary form-submit" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#home">KM<span>.</span></a>
+        <p>I build technology, explore intelligent systems, and use innovation to solve practical problems.</p>
+        <div class="footer-links" id="footerLinks"></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="copyrightYear"></span> Khawar Meherban</span>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" aria-label="Close project details">×</button>
+    <div id="modalContent"></div>
+  </dialog>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Khawar Meherban",
+    "jobTitle": "Software Engineer",
+    "address": {"@type": "PostalAddress", "addressLocality": "Rawalpindi", "addressCountry": "Pakistan"},
+    "knowsAbout": ["Software Development", "Artificial Intelligence", "Generative AI", "STEM Education"]
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
