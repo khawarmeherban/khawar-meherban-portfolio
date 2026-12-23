@@ -4,16 +4,27 @@ This workspace contains course exercises and the Noor Foods application used
 for Weeks 4–7. Week 7 is not published by the course yet; the Gemini module is
 clearly labeled as supplementary work.
 
+## Technology stack
+
+- Python, FastAPI, SQLModel, Alembic, PostgreSQL, and Docker Compose
+- Semantic HTML, CSS, JavaScript, Tailwind CSS, and daisyUI
+- Gemini REST API with Pydantic validation for the supplementary Week 7 work
+- pytest, Ruff, mypy, and GitHub Actions
+
 ## Project map
 
 - [`week-01/`](week-01/), [`week-02/`](week-02/), [`week-03/`](week-03/):
   earlier course exercises.
 - [`week-04/noor-foods-db/`](week-04/noor-foods-db/): PostgreSQL schema,
   persistent Docker Compose database, and Noor Foods API project.
+- [`week-04/products-api/`](week-04/products-api/): the earlier in-memory
+  Products API exercise, retained separately from the database-backed API.
 - [`week-05/Noor Food app/`](week-05/Noor%20Food%20app/): API-backed catalogue
   and staff order form.
 - [`week-05/personal-site/`](week-05/personal-site/): Tailwind CSS and daisyUI
   personal website assignment.
+- [`week-06/`](week-06/) and [`week-07/`](week-07/): agent workflow and
+  supplementary LLM exercise notes.
 - [`docs/`](docs/): architecture, database, API, decisions, progress, and the
   Week 4–7 completion checklist.
 
@@ -92,3 +103,12 @@ uv run python scripts/evaluate_inventory.py
 See [docs/progress.md](docs/progress.md) for verified results and
 [docs/week-04-to-week-07-checklist.md](docs/week-04-to-week-07-checklist.md)
 for every curriculum item and its status.
+
+## Automation and roadmap
+
+GitHub Actions runs the Noor Foods API lint, format, type, and test checks
+against PostgreSQL. Remaining manual items and their evidence are recorded in
+[docs/progress.md](docs/progress.md); the main follow-ups are the DBeaver GUI
+exercise, an authorized browser order, and live Gemini evaluation when a key is
+available. Week 7 remains supplementary until the official lessons are
+published.

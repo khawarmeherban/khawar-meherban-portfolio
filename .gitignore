@@ -1,11 +1,33 @@
-test_task.py
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, and test/lint caches
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
-.venv/
-venv/
-.DS_Store
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local databases and generated build output
 *.db
 *.sqlite
 *.sqlite3
+*.egg-info/
+build/
+dist/
+site-packages/
+
+# JavaScript dependencies/build output
+node_modules/
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/

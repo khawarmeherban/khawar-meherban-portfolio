@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Replace with your deployed domain:
-# Sitemap: https://example.com/sitemap.xml

@@ -1,0 +1,48 @@
+tickets:
+  - id: TKT-1001
+    customer_email: finance@acme.example
+    customer_tier: enterprise
+    subject: Charged twice on invoice #88412
+    body: |
+      Hi team, our corporate card was charged $2,400 twice on March 1 for invoice #88412.
+      Please refund the duplicate charge urgently and send an updated receipt.
+
+  - id: TKT-1002
+    customer_email: devops@northwind.example
+    customer_tier: enterprise
+    subject: Production webhook returning HTTP 500
+    body: |
+      Since 09:15 UTC our production checkout webhook has been failing with HTTP 500
+      and timeouts. Customers cannot complete orders. This is a live outage!
+
+  - id: TKT-1003
+    customer_email: sara@brightlabs.example
+    customer_tier: pro
+    subject: Locked out after SSO migration
+    body: |
+      I cannot log in after our admin enabled SAML SSO this morning. My 2FA code is
+      rejected and my account says locked. I need access before my 2pm client demo.
+
+  - id: TKT-1004
+    customer_email: pm@solaris.example
+    customer_tier: pro
+    subject: Export analytics dashboard to CSV
+    body: |
+      We love the new usage charts! Could you add a button to export the weekly
+      analytics table to CSV or Parquet? No rush, just a roadmap suggestion.
+
+  - id: TKT-1005
+    customer_email: info@localshop.example
+    customer_tier: free
+    subject: Office hours and webinar schedule
+    body: |
+      Hello, where can I find the schedule for next month's community onboarding
+      webinars? Thanks!
+
+  - id: TKT-1006
+    customer_email: ops@globex.example
+    customer_tier: pro
+    subject: Intermittent error when uploading PDF > 10MB
+    body: |
+      When our agents upload PDF attachments larger than 10MB, the upload spins for
+      30 seconds and then shows "Unexpected server error". Smaller files work fine.

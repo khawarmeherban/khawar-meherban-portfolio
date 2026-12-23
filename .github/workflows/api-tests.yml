@@ -1,0 +1,52 @@
+name: API checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_DB: noor_foods
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d noor_foods"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    defaults:
+      run:
+        working-directory: week-04/noor-foods-db/noor-foods-api
+    env:
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/noor_foods
+      TEST_DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/noor_foods
+      JWT_SECRET_KEY: ci-secret-key-32-bytes-or-longer-1234
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.6"
+      - name: Set up Python
+        run: uv python install 3.14
+      - name: Sync dependencies
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run ruff check --no-cache .
+      - name: Check formatting
+        run: uv run ruff format --check .
+      - name: Type check
+        run: uv run mypy .
+      - name: Run tests
+        run: uv run pytest
